@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.yt-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.yt-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.yt-scrollbar::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 9999px;
+}
+
+.yt-scrollbar:hover::-webkit-scrollbar-thumb {
+  background: #71717a;
+}
+
+.yt-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #a1a1aa;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

@@ -1,0 +1,182 @@
+export const categories = [
+  'Barchasi',
+  'Dasturlash',
+  'Oʻyinlar',
+  'Musiqa',
+  'Sport',
+  'Avtotuning',
+  'Jonli efirlar',
+  'React JS',
+  'Sunʼiy intellekt',
+  'Podcastlar'
+];
+
+export const videos = [
+  {
+    id: '1',
+    youtubeId: 'SqcY0GlETPk',
+    title: 'React va Tailwind CSS da 0 dan YouTube Clone yaratamiz | Toʻliq darslik',
+    channel: 'SAID GAYRATOV',
+    verified: true,
+    views: '142 ming marta',
+    timestamp: '2 kun oldin',
+    duration: '1:20:04',
+    category: 'Dasturlash',
+    avatarColor: 'from-rose-500 to-purple-600',
+    bannerColor: 'from-rose-600 via-purple-700 to-indigo-900',
+    subscribers: '245 ming',
+    description: 'React, Tailwind CSS va zamonaviy frontend arxitektura asosida 0 dan mukammal YouTube Clone yaratish boʻyicha toʻliq amaliy qoʻllanma.',
+    thumbnail: 'https://i.ytimg.com/vi/SqcY0GlETPk/hqdefault.jpg'
+  },
+  {
+    id: '2',
+    youtubeId: 'bMknfKXIFA8',
+    title: 'Frontend dasturlashga kirish: HTML, CSS, JavaScript va React yoʻl xaritasi',
+    channel: 'IT LIVE ACADEMY',
+    verified: true,
+    views: '89 ming marta',
+    timestamp: '1 hafta oldin',
+    duration: '11:55:27',
+    category: 'Dasturlash',
+    avatarColor: 'from-blue-500 to-cyan-500',
+    bannerColor: 'from-blue-600 via-cyan-600 to-slate-900',
+    subscribers: '180 ming',
+    description: 'IT LIVE ACADEMY bilan zamonaviy veb-dasturlashni bosqichma-bosqich oʻrganing va real loyihalar yarating.',
+    thumbnail: 'https://i.ytimg.com/vi/bMknfKXIFA8/hqdefault.jpg'
+  },
+  {
+    id: '3',
+    youtubeId: '31kplxJn6nw',
+    title: 'JDM Supercars: Tungi shahar boʻylab eng kuchli tyuning loyihalar',
+    channel: 'AVTOTUNINGUZ',
+    verified: false,
+    views: '64 ming marta',
+    timestamp: '3 kun oldin',
+    duration: '08:15',
+    category: 'Avtotuning',
+    avatarColor: 'from-amber-500 to-orange-600',
+    bannerColor: 'from-amber-600 via-orange-700 to-zinc-900',
+    subscribers: '92 ming',
+    description: 'Eng sara JDM va sport avtomobillarining tungi poygalari va eksklyuziv tyuning obzorlari.',
+    thumbnail: 'https://i.ytimg.com/vi/31kplxJn6nw/hqdefault.jpg'
+  },
+  {
+    id: '4',
+    youtubeId: 'edYCtaNueQY',
+    title: 'CS2 Competitive: Eng yaxshi highlightlar va pro taktika sirlari',
+    channel: 'Cyber Arena UZ',
+    verified: true,
+    views: '215 ming marta',
+    timestamp: '5 kun oldin',
+    duration: '04:12',
+    category: 'Oʻyinlar',
+    avatarColor: 'from-emerald-500 to-teal-600',
+    bannerColor: 'from-emerald-600 via-teal-700 to-zinc-900',
+    subscribers: '310 ming',
+    description: 'Counter-Strike 2 oʻyinidagi eng kuchli lahzalar, granata tashlash nuqtalari va jamoaviy strategiyalar.',
+    thumbnail: 'https://i.ytimg.com/vi/edYCtaNueQY/hqdefault.jpg'
+  },
+  {
+    id: '5',
+    youtubeId: 'jNQXAC9IVRw',
+    title: 'El Clásico: Real Madrid vs FC Barcelona — Eng hayajonli lahzalar',
+    channel: 'Futbol TV',
+    verified: true,
+    views: '1,2 mln marta',
+    timestamp: '2 hafta oldin',
+    duration: '00:19',
+    category: 'Sport',
+    avatarColor: 'from-indigo-500 to-blue-600',
+    bannerColor: 'from-indigo-600 via-blue-800 to-slate-950',
+    subscribers: '1,4 mln',
+    description: 'Yevropa futbolidagi eng shiddatli qarama-qarshilik — Real Madrid va Barcelona uchrashuvidan eng sara gollar.',
+    thumbnail: 'https://i.ytimg.com/vi/jNQXAC9IVRw/hqdefault.jpg'
+  },
+  {
+    id: '6',
+    youtubeId: 'jfKfPfyJRdk',
+    title: 'Kod yozish va dars qilish uchun eng zoʻr Lo-Fi musiqa toʻplami',
+    channel: 'Chill Beats Studio',
+    verified: false,
+    views: '530 ming marta',
+    timestamp: '1 oy oldin',
+    duration: 'LIVE',
+    category: 'Musiqa',
+    avatarColor: 'from-purple-500 to-pink-500',
+    bannerColor: 'from-purple-700 via-pink-700 to-zinc-950',
+    subscribers: '890 ming',
+    description: 'Diqqatni jamlash, dasturlash va oʻqish paytida tinglash uchun 24/7 sokin Lo-Fi ohanglar.',
+    thumbnail: 'https://i.ytimg.com/vi/jfKfPfyJRdk/hqdefault.jpg'
+  },
+  {
+    id: '7',
+    youtubeId: 'aircAruvnKk',
+    title: 'Sunʼiy intellekt yordamida 3D animatsiyalar yaratish sirlari',
+    channel: 'AI Creator Lab',
+    verified: true,
+    views: '98 ming marta',
+    timestamp: '4 kun oldin',
+    duration: '19:13',
+    category: 'Sunʼiy intellekt',
+    avatarColor: 'from-fuchsia-500 to-violet-600',
+    bannerColor: 'from-fuchsia-700 via-violet-800 to-slate-950',
+    subscribers: '420 ming',
+    description: 'Neyron tarmoqlar qanday ishlashi va zamonaviy AI vositalari orqali kontent yaratish texnologiyalari.',
+    thumbnail: 'https://i.ytimg.com/vi/aircAruvnKk/hqdefault.jpg'
+  },
+  {
+    id: '8',
+    youtubeId: 'w7ejDZ8SWv8',
+    title: 'React 19 yangi imkoniyatlari va hooklar bilan professional ishlash',
+    channel: 'React Official',
+    verified: true,
+    views: '310 ming marta',
+    timestamp: '3 hafta oldin',
+    duration: '1:48:48',
+    category: 'React JS',
+    avatarColor: 'from-sky-400 to-blue-600',
+    bannerColor: 'from-sky-500 via-blue-700 to-slate-900',
+    subscribers: '1,1 mln',
+    description: 'React ekotizimidagi eng soʻnggi yangilanishlar, optimizatsiya va katta loyihalarda state boshqaruvi.',
+    thumbnail: 'https://i.ytimg.com/vi/w7ejDZ8SWv8/hqdefault.jpg'
+  }
+];
+
+export const shortsList = [
+  {
+    id: 's1',
+    youtubeId: 'aqz-KE-bpKQ',
+    title: 'React da 30 soniyada Custom Hook yozamiz #react #frontend',
+    channel: 'SAID GAYRATOV',
+    avatarColor: 'from-rose-500 to-purple-600',
+    likes: '24 ming',
+    commentsCount: 342
+  },
+  {
+    id: 's2',
+    youtubeId: '31kplxJn6nw',
+    title: 'Tungi Toshkent koʻchalarida Nissan GT-R ovozi #jdm #tuning',
+    channel: 'AVTOTUNINGUZ',
+    avatarColor: 'from-amber-500 to-orange-600',
+    likes: '58 ming',
+    commentsCount: 819
+  },
+  {
+    id: 's3',
+    youtubeId: 'edYCtaNueQY',
+    title: 'CS2 Mirage 1v5 Clutch — Aql bovar qilmas reaksiya #cs2 #gaming',
+    channel: 'Cyber Arena UZ',
+    avatarColor: 'from-emerald-500 to-teal-600',
+    likes: '91 ming',
+    commentsCount: 1204
+  },
+  {
+    id: 's4',
+    youtubeId: 'aircAruvnKk',
+    title: 'Sunʼiy intellekt kelajakni qanday oʻzgartirmoqda? #ai #tech',
+    channel: 'AI Creator Lab',
+    avatarColor: 'from-fuchsia-500 to-violet-600',
+    likes: '43 ming',
+    commentsCount: 510
+  }
+];
